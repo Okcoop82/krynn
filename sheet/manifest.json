@@ -1,0 +1,2 @@
+{"name":"Krynn Character Sheet","short_name":"Char Sheet","description":"Living AD&D 2nd edition character sheet for Krynn.","id":"./","start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#0d0e09","theme_color":"#0d0e09",
+ "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
