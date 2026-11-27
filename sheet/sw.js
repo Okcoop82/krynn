@@ -1,5 +1,5 @@
 // Offline cache. VERSION changes on every publish so installed apps pick up the new page.
-const VERSION = 'sheet-202611272006';
+const VERSION = 'sheet-202611272130';
 const SHELL = ['./', './index.html', './manifest.json', './icon-180.png', './icon-192.png', './icon-512.png', './jsqr.min.js'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('sheet-') && k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
